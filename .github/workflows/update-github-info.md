@@ -37,6 +37,7 @@ drafting changes. Use web-fetch to consult both:
 
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awsome workflows: https://awesome-copilot.github.com/workflows/
 
 Select at most three new, practical developer updates published in the last 14
 days. Prefer items that fit Mona's editorial notes, avoid links already listed
